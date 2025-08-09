@@ -1,7 +1,7 @@
 {
-  "name": "nanobrowser",
+  "name": "alpha-browser",
   "version": "0.1.8",
-  "description": "AI web automation tool",
+  "description": "AI web automation tool - Made with love by Team Alpha",
   "license": "Apache-2.0",
   "repository": {
     "type": "git",

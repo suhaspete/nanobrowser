@@ -12,24 +12,24 @@
 
 </div>
 
-## 🌐 Nanobrowser
+## 🌐 Alpha Browser
 
-Nanobrowser is an open-source AI web automation tool that runs in your browser. A free alternative to OpenAI Operator with flexible LLM options and multi-agent system.
+Alpha Browser is an open-source AI web automation tool that runs in your browser. A free alternative to OpenAI Operator with flexible LLM options and multi-agent system. Made with love by Team Alpha.
 
-⬇️ Get [Nanobrowser from Chrome Web Store](https://chromewebstore.google.com/detail/nanobrowser/imbddededgmcgfhfpcjmijokokekbkal) for free
+⬇️ Get Alpha Browser for free - Made with love by Team Alpha
 
-👏 Join the community in [Discord](https://discord.gg/NN3ABHggMK) | [X](https://x.com/nanobrowser_ai)
+👏 Join the community and show some love to Team Alpha
 
-❤️ Loving Nanobrowser? Give us a star 🌟 and help spread the word!
+❤️ Loving Alpha Browser? Give us a star 🌟 and help spread the word!
 
 <div align="center">
-<img src="https://github.com/user-attachments/assets/112c4385-7b03-4b81-a352-4f348093351b" width="600" alt="Nanobrowser Demo GIF" />
-<p><em>Nanobrowser's multi-agent system analyzing HuggingFace in real-time, with the Planner intelligently self-correcting when encountering obstacles and dynamically instructing the Navigator to adjust its approach—all running locally in your browser.</em></p>
+<img src="https://github.com/user-attachments/assets/112c4385-7b03-4b81-a352-4f348093351b" width="600" alt="Alpha Browser Demo GIF" />
+<p><em>Alpha Browser's multi-agent system analyzing HuggingFace in real-time, with the Planner intelligently self-correcting when encountering obstacles and dynamically instructing the Navigator to adjust its approach—all running locally in your browser. Made with love by Team Alpha.</em></p>
 </div>
 
-## 🔥Why Nanobrowser?
+## 🔥Why Alpha Browser?
 
-Looking for a powerful AI web agent without the $200/month price tag of OpenAI Operator? **Nanobrowser** , as a chrome extension, delivers premium web automation capabilities while keeping you in complete control:
+Looking for a powerful AI web agent without the $200/month price tag of OpenAI Operator? **Alpha Browser** , as a chrome extension, delivers premium web automation capabilities while keeping you in complete control. Made with love by Team Alpha:
 
 - **100% Free** - No subscription fees or hidden costs. Just install and use your own API keys, and you only pay what you use with your own API keys.
 - **Privacy-Focused** - Everything runs in your local browser. Your credentials stay with you, never shared with any cloud service.
@@ -136,7 +136,7 @@ If you prefer to build Nanobrowser yourself, follow these steps:
 
 ## 🤖 Choosing Your Models
 
-Nanobrowser allows you to configure different LLM models for each agent to balance performance and cost. Here are recommended configurations:
+Alpha Browser allows you to configure different LLM models for each agent to balance performance and cost. Here are recommended configurations:
 
 ### Better Performance
 - **Planner & Validator**: Claude 3.7 Sonnet
@@ -191,13 +191,13 @@ Here are some powerful tasks you can accomplish with just a sentence:
 
 ## 🛠️ Roadmap
 
-We're actively developing Nanobrowser with exciting features on the horizon, welcome to join us! 
+We're actively developing Alpha Browser with exciting features on the horizon, welcome to join Team Alpha! 
 
 Check out our detailed roadmap and upcoming features in our [GitHub Discussions](https://github.com/nanobrowser/nanobrowser/discussions/85). 
 
 ## 🤝 Contributing
 
-**We need your help to make Nanobrowser even better!**  Contributions of all kinds are welcome:
+**We need your help to make Alpha Browser even better!** Team Alpha welcomes contributions of all kinds:
 
 *  **Share Prompts & Use Cases** 
    * Join our [Discord server](https://discord.gg/NN3ABHggMK).
@@ -243,9 +243,9 @@ Huge thanks to their creators and contributors!
 
 This project is licensed under the Apache License 2.0 - see the [LICENSE](LICENSE) file for details.
 
-Made with ❤️ by the Nanobrowser Team. 
+Made with ❤️ by Team Alpha. 
 
-Like Nanobrowser? Give us a star 🌟 and join us in [Discord](https://discord.gg/NN3ABHggMK) | [X](https://x.com/nanobrowser_ai)
+Like Alpha Browser? Give us a star 🌟 and show some love to Team Alpha!
 
 ## ⚠️ DISCLAIMER ON DERIVATIVE PROJECTS
 
